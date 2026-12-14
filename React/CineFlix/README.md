@@ -2,19 +2,22 @@
 
 ## Présentation
 
-Cette partie regroupe les projets et applications développés avec React dans le cadre des travaux pratiques et des projets académiques.
+Cette partie regroupe les projets réalisés avec React dans le cadre des travaux pratiques et des projets académiques.
 
 ## Technologie utilisée
 
 - React
+- JavaScript
+- HTML
+- CSS
 
-## Projet réalisé : CineFlix
+## Projet : CineFlix
 
-CineFlix est une application web développée avec React. Elle regroupe deux fonctionnalités principales : Movies et Todo List.
+CineFlix est une application web développée avec React. Elle regroupe deux fonctionnalités principales dans une seule application : Movies et Todo List.
 
 ### 1. Movies
 
-Cette section permet de découvrir et consulter des films.
+Cette section permet de consulter et de rechercher des films.
 
 **Fonctionnalités :**
 - Affichage des films.
@@ -23,25 +26,25 @@ Cette section permet de découvrir et consulter des films.
 
 ### 2. Todo List
 
-Cette section permet de gérer les tâches.
+Cette section permet de gérer les tâches quotidiennes.
 
 **Fonctionnalités :**
 - Ajouter des tâches.
-- Afficher la liste des tâches.
+- Afficher les tâches.
 - Gérer les tâches.
 - Supprimer des tâches.
 
 ## Captures d'écran
 
-### Capture 1
+### Capture 1 - CineFlix
 
 ![CineFlix 1](CineFlix/CineFlix%201.png)
 
-### Capture 2
+### Capture 2 - CineFlix
 
 ![CineFlix 2](CineFlix/CineFlix%202.png)
 
-### Capture 3
+### Capture 3 - CineFlix
 
 ![CineFlix 3](CineFlix/CineFlix%203.png)
 
@@ -49,7 +52,9 @@ Cette section permet de gérer les tâches.
 
 ```text
 React/
+│
 ├── README.md
+│
 └── CineFlix/
     ├── README.md
     ├── CineFlix 1.png
@@ -62,4 +67,4 @@ React/
 
 ## Objectif
 
-Mettre en pratique les notions de développement avec React et réaliser une application web fonctionnelle.
+Mettre en pratique les notions de développement web avec React et créer une application interactive regroupant la consultation de films et la gestion des tâches.
