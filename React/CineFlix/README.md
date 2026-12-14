@@ -24,8 +24,8 @@ Développer une application permettant de consulter des films et de gérer ses t
 
 ## Captures d'écran
 
-### Movies
-Les captures d'écran de la section Movies seront ajoutées ici.
+![CineFlix 1](CineFlix%201.png)
 
-### Todo List
-Les captures d'écran de la section Todo List seront ajoutées ici.
+![CineFlix 2](CineFlix%202.png)
+
+![CineFlix 3](CineFlix%203.png)
