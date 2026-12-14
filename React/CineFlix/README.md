@@ -7,9 +7,6 @@ Cette partie regroupe les projets réalisés avec React dans le cadre des travau
 ## Technologie utilisée
 
 - React
-- JavaScript
-- HTML
-- CSS
 
 ## Projet : CineFlix
 
@@ -36,17 +33,17 @@ Cette section permet de gérer les tâches quotidiennes.
 
 ## Captures d'écran
 
-### Capture 1 - CineFlix
+### CineFlix - Capture 1
 
-![CineFlix 1](CineFlix/CineFlix%201.png)
+![CineFlix 1](CineFlix 1.png)
 
-### Capture 2 - CineFlix
+### CineFlix - Capture 2
 
-![CineFlix 2](CineFlix/CineFlix%202.png)
+![CineFlix 2](CineFlix 2.png)
 
-### Capture 3 - CineFlix
+### CineFlix - Capture 3
 
-![CineFlix 3](CineFlix/CineFlix%203.png)
+![CineFlix 3](CineFlix 3.png)
 
 ## Structure du projet
 
