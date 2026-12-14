@@ -7,9 +7,7 @@ Todo Final est une application web développée avec React permettant de gérer 
 ## Technologies utilisées
 
 - React
-- JavaScript
-- HTML
-- CSS
+
 
 ## Fonctionnalités
 
