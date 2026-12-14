@@ -7,9 +7,6 @@ Cette partie regroupe les applications développées avec React dans le cadre de
 ## Technologies utilisées
 
 - React
-- JavaScript
-- HTML
-- CSS
 
 ## Projet : CineFlix
 
