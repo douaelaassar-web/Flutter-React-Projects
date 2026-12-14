@@ -33,18 +33,11 @@ Cette section permet de gérer les tâches quotidiennes.
 
 ## Captures d'écran
 
-### CineFlix - Capture 1
+<img src="./CineFlix/CineFlix%201.png" alt="CineFlix 1" width="100%">
 
-![CineFlix 1](CineFlix 1.png)
+<img src="./CineFlix/CineFlix%202.png" alt="CineFlix 2" width="100%">
 
-### CineFlix - Capture 2
-
-![CineFlix 2](CineFlix 2.png)
-
-### CineFlix - Capture 3
-
-![CineFlix 3](CineFlix 3.png)
-
+<img src="./CineFlix/CineFlix%203.png" alt="CineFlix 3" width="100%">
 ## Structure du projet
 
 ```text
