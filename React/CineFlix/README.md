@@ -1,31 +1,33 @@
-# CineFlix - React Application
+# CineFlix React
 
-## Présentation
-CineFlix est une application web développée avec React. Elle regroupe deux fonctionnalités principales : la gestion des films (Movies) et la gestion des tâches (Todo List).
-
-## Objectif
-Développer une application permettant de consulter des films et de gérer ses tâches dans une seule interface.
-
-## Technologie utilisée
-- React
+Projet pédagogique React basé sur les supports du cours.
 
 ## Fonctionnalités
+- Page Login avec formulaire contrôlé (`useState`, `onChange`, `onSubmit`)
+- Navigation avec `react-router-dom` (`BrowserRouter`, `Routes`, `Route`, `Navigate`, `Link`, `useParams`)
+- Menu Drawer avec DaisyUI
+- Todo List : ajouter, cocher et supprimer des tâches
+- Movies : afficher, rechercher et filtrer les films
+- Page détail dynamique pour chaque film
+- `useEffect` pour mettre à jour le titre du document
+- Méthodes Array : `map`, `filter`, `find` et opérateur spread `...`
 
-### 1. Movies
-- Affichage des films.
-- Recherche de films.
-- Consultation des informations des films.
+## Installation
 
-### 2. Todo List
-- Ajouter des tâches.
-- Afficher les tâches.
-- Gérer les tâches.
-- Supprimer des tâches.
+Installer Node.js LTS, puis ouvrir ce dossier dans VS Code et exécuter :
 
-## Captures d'écran
+```bash
+npm install
+npm start
+```
 
-![CineFlix 1](CineFlix%201.png)
+Le site s'ouvre normalement sur http://localhost:3000
 
-![CineFlix 2](CineFlix%202.png)
+## Dépendances et configuration DaisyUI
 
-![CineFlix 3](CineFlix%203.png)
+Le projet utilise Create React App comme dans le cours, React Router, Tailwind CSS 3.4.14 et DaisyUI.
+Les fichiers `tailwind.config.js`, `postcss.config.js` et `src/index.css` contiennent la configuration étudiée dans le support.
+
+## Connexion de démonstration
+
+Saisir une adresse email valide et un mot de passe non vide. L'authentification est simulée côté client : ce projet ne contient pas de serveur ni de vraie base de données.
