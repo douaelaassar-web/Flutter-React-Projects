@@ -7,7 +7,9 @@ Todo Final est une application web développée avec React permettant de gérer 
 ## Technologies utilisées
 
 - React
-
+- JavaScript
+- HTML
+- CSS
 
 ## Fonctionnalités
 
@@ -19,5 +21,31 @@ Todo Final est une application web développée avec React permettant de gérer 
 
 ## Captures d'écran
 
-Les captures d'écran de l'application seront présentées dans cette section.
+### Capture 1
 
+![Todo Final 1](todo_final%201.png)
+
+### Capture 2
+
+![Todo Final 2](todo_final%202.png)
+
+### Capture 3
+
+![Todo Final 3](todo_final%203.png)
+
+## Structure du projet
+
+```text
+todo_final/
+├── README.md
+├── todo_final 1.png
+├── todo_final 2.png
+├── todo_final 3.png
+├── src/
+├── public/
+└── package.json
+```
+
+## Objectif
+
+Mettre en pratique les notions de React et JavaScript à travers la création d'une application de gestion des tâches.
