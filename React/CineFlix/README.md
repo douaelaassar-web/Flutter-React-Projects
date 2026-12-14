@@ -2,30 +2,27 @@
 
 ## Présentation
 
-Cette partie regroupe les projets réalisés avec React dans le cadre des travaux pratiques et des projets académiques.
+Cette partie regroupe les applications développées avec React dans le cadre des travaux pratiques et des projets académiques.
 
-## Technologie utilisée
+## Technologies utilisées
 
 - React
+- JavaScript
+- HTML
+- CSS
 
 ## Projet : CineFlix
 
-CineFlix est une application web développée avec React. Elle regroupe deux fonctionnalités principales dans une seule application : Movies et Todo List.
+CineFlix est une application web développée avec React. Elle regroupe deux fonctionnalités principales dans une seule application.
 
-### 1. Movies
+### Movies
 
-Cette section permet de consulter et de rechercher des films.
-
-**Fonctionnalités :**
 - Affichage des films.
 - Recherche de films.
 - Consultation des informations des films.
 
-### 2. Todo List
+### Todo List
 
-Cette section permet de gérer les tâches quotidiennes.
-
-**Fonctionnalités :**
 - Ajouter des tâches.
 - Afficher les tâches.
 - Gérer les tâches.
@@ -33,28 +30,18 @@ Cette section permet de gérer les tâches quotidiennes.
 
 ## Captures d'écran
 
-<img src="./CineFlix/CineFlix%201.png" alt="CineFlix 1" width="100%">
+### Capture 1
 
-<img src="./CineFlix/CineFlix%202.png" alt="CineFlix 2" width="100%">
+![CineFlix 1](CineFlix%201.png)
 
-<img src="./CineFlix/CineFlix%203.png" alt="CineFlix 3" width="100%">
-## Structure du projet
+### Capture 2
 
-```text
-React/
-│
-├── README.md
-│
-└── CineFlix/
-    ├── README.md
-    ├── CineFlix 1.png
-    ├── CineFlix 2.png
-    ├── CineFlix 3.png
-    ├── src/
-    ├── public/
-    └── package.json
-```
+![CineFlix 2](CineFlix%202.png)
+
+### Capture 3
+
+![CineFlix 3](CineFlix%203.png)
 
 ## Objectif
 
-Mettre en pratique les notions de développement web avec React et créer une application interactive regroupant la consultation de films et la gestion des tâches.
+Mettre en pratique les notions de développement web avec React et réaliser une application interactive.
